@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ThreadSlicer</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup">
+    <header>
+      <h1>ThreadSlicer</h1>
+      <p class="tagline">Slice Gmail threads into actionable summaries.</p>
+    </header>
+
+    <section class="controls">
+      <button id="sliceBtn">Slice Thread</button>
+      <div id="status" class="status">Load a Gmail thread, then click slice.</div>
+    </section>
+
+    <section id="results" class="results hidden">
+      <div class="result-section">
+        <div class="section-header">
+          <h2>Summary</h2>
+          <button class="copy" data-copy="summary">Copy</button>
+        </div>
+        <p id="summaryText" class="text"></p>
+      </div>
+
+      <div class="result-section">
+        <div class="section-header">
+          <h2>Action Items</h2>
+          <button class="copy" data-copy="actions">Copy</button>
+        </div>
+        <ul id="actionsList" class="list"></ul>
+      </div>
+
+      <div class="result-section">
+        <div class="section-header">
+          <h2>Deadlines</h2>
+          <button class="copy" data-copy="deadlines">Copy</button>
+        </div>
+        <ul id="deadlinesList" class="list"></ul>
+      </div>
+
+      <div class="result-section">
+        <div class="section-header">
+          <h2>Decisions</h2>
+          <button class="copy" data-copy="decisions">Copy</button>
+        </div>
+        <ul id="decisionsList" class="list"></ul>
+      </div>
+
+      <div class="result-section">
+        <div class="section-header">
+          <h2>Open Questions</h2>
+          <button class="copy" data-copy="open_questions">Copy</button>
+        </div>
+        <ul id="questionsList" class="list"></ul>
+      </div>
+
+      <div class="result-section">
+        <div class="section-header">
+          <h2>Everything</h2>
+          <button class="copy" data-copy="all">Copy All</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div id="usageInfo">Usage: --</div>
+      <button id="upgradeBtn" class="link">Upgrade to Pro</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
